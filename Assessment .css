@@ -1,0 +1,220 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+   
+}
+.img{
+    height: 500px;
+    width: auto;
+ background-image: url(https://freerangestock.com/sample/167975/laptop-with-blue-website-homepage-on-the-screen.jpg);   
+ background-size: cover;
+ position: relative;
+ color: rgb(0, 136, 255);
+}
+.logo{
+    height: 70px;
+    width: 100px;
+    border: 8px double whitesmoke;
+    color:white;
+    text-align: center;
+    margin: 20px;
+}
+
+
+.tag1{
+    text-align: center;
+}
+.logo-icon{
+    
+    position: absolute;
+    margin-top: 400px;
+
+}
+
+.box{
+    height: 2400px;
+    width: 150px;
+    background-color: rgba(0, 0, 0, 0.729);
+    position: absolute;
+   
+    
+}   
+.box-text{
+    height: 270px;
+    width: 330px;
+    border: 2px solid rgba(255, 255, 255, 0.355);
+    margin-left: 1070px;
+    margin-top: 100px;
+    position: absolute;
+    background-color: rgba(255, 255, 255, 0.278);
+}
+h5{
+    margin: 20px;
+    padding-top: 25px;
+}
+p{
+color: black;
+ margin: 20px;
+}
+.box-icon{
+    height: 400px;
+    width: auto;  
+    margin-left: 200px;
+    display: flex;
+    justify-content: space-around;
+    position: relative;
+}
+.box1{
+    height: 400px;
+    width: 500px;
+}
+.box2{
+    height: 400px;
+    width: 500px; 
+}
+.fa-scale-balanced{
+    font-size: 60px;
+    padding-top: 30px;
+}
+.fa-building{
+    padding-top: 30px;
+    font-size: 60px; 
+}
+.box1-p{
+   margin: 0; 
+}
+.img-box{
+    height: 350px;
+    width: auto;
+    border:8px double black;
+    margin-left: 200px;
+}
+.img-h4{
+    margin: 20px 30px;
+    color:  rgb(0, 136, 255);
+}
+img{
+    height: 250px;
+    width: 300px;
+    margin-left: 18PX;
+}
+.text{
+     height: 170px;
+    width: 700px;
+    
+    margin-top: 100px;
+      margin-left: 200px;
+}
+.text-h4{
+    margin: 20px 30px;
+    color:  rgb(0, 136, 255);
+    font-size: 25px;
+    
+}
+.company-img{
+    height: 340px;
+    width: 1000px;
+    margin-left: 200px;
+    justify-content: space-evenly;
+    display: flex;
+    flex-flow:  wrap-reverse;
+    gap:30px;
+    
+}
+.company-img1{
+    height: 150px;
+    width: 220px;
+    border: 2px solid black;
+    background-image: url(company1.png);
+    background-size: cover;
+}
+.company-img2{
+    height: 150px;
+    width: 220px;
+    border: 2px solid black;
+    background-image: url(company2.jpg);
+    background-size: cover;
+}
+ .company-img3{
+    height: 150px;
+    width: 220px;
+    border: 2px solid black;
+    background-image: url(company4.jpg);
+    background-size: cover;
+}
+.company-img4{
+    height: 150px;
+    width: 220px;
+    border: 2px solid black;
+    background-image: url(company4.jpg);
+    background-size: cover;
+}
+.company-img5{
+    height: 150px;
+    width: 220px;
+    border: 2px solid black;
+    background-image: url(company5.jpg);
+    background-size: cover;
+}
+.company-img6{
+    height: 150px;
+    width: 220px;
+    border: 2px solid black;
+    background-image: url(company6.jpg);
+    background-size: cover;
+}
+.company-img7{
+    height: 150px;
+    width: 220px;
+    border: 2px solid black;
+    background-image: url(company7.png);
+    background-size: cover;
+}.company-img8{
+    height: 150px;
+    width: 220px;
+    border: 2px solid black;
+    background-image: url(company8.png);
+    background-size: cover;
+}
+.box-text-input{
+    height: 400px;
+    width: auto;
+    
+    margin-left: 200px;
+    margin-top: 100px;
+    display: flex;
+    justify-content: space-evenly;
+}
+.box-text1-input{
+    height: 300px;
+    width: 400px;
+    border: 8px double black;
+}
+.box-text-input1{
+    height: 300px;
+    width: 400px;
+}
+.text-inp{
+    height: 30px;
+    width: 300px;
+    border-radius: 5px;
+}
+.email{
+    height: 30px;
+    width: 300px;
+    border-radius: 5px;
+    margin-top: 30px;
+}
+.form{
+     height: 100px;
+    width: 300px;
+    border-radius: 5px;
+    margin-top: 30px;
+}
+.Send{
+    
+    border-radius: 5px;
+    margin-top: 10px;
+    margin-left: 260px;
+}
